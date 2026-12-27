@@ -1,0 +1,4 @@
+```text
+gTTS
+edge-tts
+pydub
